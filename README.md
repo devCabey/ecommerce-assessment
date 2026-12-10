@@ -1,23 +1,21 @@
-# INSTRUCTIONS TO RUN APPLICATION SUCCESSFULLY
+# E-commerce assessment (2023 take-home)
 
-## To Run The Server
+A take-home assessment from September 2023: a GraphQL API (`engine/`) with a React storefront (`client/`) for browsing the catalog, managing a cart and checking out. The admin app (`admin/`) was outside the time box and is unfinished.
 
-1.  Open project folder in your terminal /ecommerce-assessment
-2.  Change directory to engine folder using `cd engine`
-3.  Run `yarn install` to install all necessary dependencies
-4.  After successfully installing the dependencies run `yarn dev` to run the server
-5.  For easy setup .env file was not implemented hence server will be running on `http://localhost:5000/graphql`
+**Stack:** TypeScript, GraphQL, React
 
-<!-- To Run The Client -->
+## Run the server
 
-## To Run Client
+1. Open the project folder in your terminal: `/ecommerce-assessment`
+2. Change to the engine folder: `cd engine`
+3. Install dependencies: `yarn install`
+4. Start the server: `yarn dev`
+5. The server runs at `http://localhost:5000/graphql` (no `.env` file is needed)
 
-1.  Open project folder in another terminal /ecommerce-assessment
-2.  Change directory to the client folder using `cd client`
-3.  Run `npm install` to install all necessary dependencies
-4.  After successfully installing dependencies run `npm start` to start client app
-5.  Client will be running on `http://localhost:3000`
+## Run the client
 
-## To Run Admin
-
-NB.Admin is still under development and not available at the moment
+1. Open the project folder in another terminal: `/ecommerce-assessment`
+2. Change to the client folder: `cd client`
+3. Install dependencies: `npm install`
+4. Start the client: `npm start`
+5. The client runs at `http://localhost:3000`
